@@ -1,8 +1,8 @@
 {
  "logiciel": "dartoscope",
- "version": "1.5.0",
- "sha256": "3ccbee3a267eb633400f2d3941b1315216ae4b7367c531ae0552d8f3b1965bc8",
- "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.5.0.exe",
- "notes": "Voix d'annonceur, tournois, bull-off et bouton de mise à jour",
- "signature": "VZ1GH-JTNPH-G85AY-Y3G34-2QRST-AWQRH-P8BK5-AE70D"
+ "version": "1.6.0",
+ "sha256": "b152de10cf6ccc565a3006c909c1f33174870d1fff4c336b638cd05b64981f31",
+ "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.6.0.exe",
+ "notes": "Nouvel écran d'accueil : réglages du jeu en plein écran et bouton Retour aux jeux",
+ "signature": "CRHAR-JCV6M-4MY4C-35HR9-TXTXY-0WXS9-Z04RV-G7K2X"
 }

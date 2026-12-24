@@ -1,8 +1,8 @@
 {
  "logiciel": "dartoscope",
- "version": "1.6.0",
- "sha256": "b152de10cf6ccc565a3006c909c1f33174870d1fff4c336b638cd05b64981f31",
- "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.6.0.exe",
- "notes": "Nouvel écran d'accueil : réglages du jeu en plein écran et bouton Retour aux jeux",
- "signature": "CRHAR-JCV6M-4MY4C-35HR9-TXTXY-0WXS9-Z04RV-G7K2X"
+ "version": "1.7.0",
+ "sha256": "0a884b7d120e49088b346ed6cfd90e8c0f7dce978c0fdfbdd9968163acb9b520",
+ "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.7.0.exe",
+ "notes": "Retours des joueurs : cricket (segment ouvert, son sur bonne touche), affichage des manches, finish amélioré, détection affinée, image caméra et cible réelle/simulée en option",
+ "signature": "WQGBG-HKHTW-BCSTG-CS6VT-GFKJY-GQXGR-V5X00-A0XXJ"
 }

@@ -1,8 +1,8 @@
 {
  "logiciel": "dartoscope",
- "version": "1.7.0",
- "sha256": "0a884b7d120e49088b346ed6cfd90e8c0f7dce978c0fdfbdd9968163acb9b520",
- "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.7.0.exe",
- "notes": "Retours des joueurs : cricket (segment ouvert, son sur bonne touche), affichage des manches, finish amélioré, détection affinée, image caméra et cible réelle/simulée en option",
- "signature": "WQGBG-HKHTW-BCSTG-CS6VT-GFKJY-GQXGR-V5X00-A0XXJ"
+ "version": "1.8.0",
+ "sha256": "99c314c9e1508c21bfd879dd883c8e8136644d541f018f4c394f5fe1c6a6bfda",
+ "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.8.0.exe",
+ "notes": "Nouveau nom et logo : HexaDarts (l'application se met à jour sur place, licence et données conservées)",
+ "signature": "JF7YQ-THBW2-X96VM-N1J9N-7E3WM-197R5-3QPV0-WGZ3J"
 }

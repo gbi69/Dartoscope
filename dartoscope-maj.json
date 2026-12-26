@@ -1,8 +1,8 @@
 {
  "logiciel": "dartoscope",
- "version": "1.10.0",
- "sha256": "4934bab46d1ae59c5913cc052c1a053acd0938f64f784ffc5c7482a53d4a6f93",
- "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.10.0.exe",
- "notes": "Code d'administration pour verrouiller les Paramètres, administration à distance depuis le réseau local, et ouverture du jeu pour une durée (minutes, parties ou manches)",
- "signature": "P4JT6-1YKAR-36V73-KA8TW-ZFVMN-FN0GX-R9SN9-E1TY1"
+ "version": "1.11.0",
+ "sha256": "eb28b5fc6e79cc22f14584951af7f3b82319d087230b91cb1422e67d926d89be",
+ "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.11.0.exe",
+ "notes": "Interface unique pour plusieurs cibles, et nouvelle liste des joueurs (moyenne X01, classement par parties jouées, recherche)",
+ "signature": "7RGJG-MMAP1-EEWP8-FST64-7WTK8-TGB8G-0M7P8-3D7G7"
 }

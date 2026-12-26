@@ -1,8 +1,8 @@
 {
  "logiciel": "dartoscope",
- "version": "1.8.0",
- "sha256": "99c314c9e1508c21bfd879dd883c8e8136644d541f018f4c394f5fe1c6a6bfda",
- "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.8.0.exe",
- "notes": "Nouveau nom et logo : HexaDarts (l'application se met à jour sur place, licence et données conservées)",
- "signature": "JF7YQ-THBW2-X96VM-N1J9N-7E3WM-197R5-3QPV0-WGZ3J"
+ "version": "1.9.0",
+ "sha256": "63bd93cbdf619e461756d86611fabc43e0529e81aa02e4005d2d130f9242d7c0",
+ "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.9.0.exe",
+ "notes": "Nouvelles moqueries et voix (dont celles du 26), correctif de détection (fléchette tombée) et améliorations d'affichage",
+ "signature": "S0YJA-KSSHZ-3E5Z9-M6Y06-Z5YVP-B63P4-XGEMX-SWRW4"
 }

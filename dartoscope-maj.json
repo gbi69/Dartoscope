@@ -1,8 +1,8 @@
 {
  "logiciel": "dartoscope",
- "version": "1.9.0",
- "sha256": "63bd93cbdf619e461756d86611fabc43e0529e81aa02e4005d2d130f9242d7c0",
- "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.9.0.exe",
- "notes": "Nouvelles moqueries et voix (dont celles du 26), correctif de détection (fléchette tombée) et améliorations d'affichage",
- "signature": "S0YJA-KSSHZ-3E5Z9-M6Y06-Z5YVP-B63P4-XGEMX-SWRW4"
+ "version": "1.10.0",
+ "sha256": "4934bab46d1ae59c5913cc052c1a053acd0938f64f784ffc5c7482a53d4a6f93",
+ "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.10.0.exe",
+ "notes": "Code d'administration pour verrouiller les Paramètres, administration à distance depuis le réseau local, et ouverture du jeu pour une durée (minutes, parties ou manches)",
+ "signature": "P4JT6-1YKAR-36V73-KA8TW-ZFVMN-FN0GX-R9SN9-E1TY1"
 }

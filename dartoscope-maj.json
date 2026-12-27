@@ -1,8 +1,8 @@
 {
  "logiciel": "dartoscope",
- "version": "1.11.0",
- "sha256": "eb28b5fc6e79cc22f14584951af7f3b82319d087230b91cb1422e67d926d89be",
- "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.11.0.exe",
- "notes": "Interface unique pour plusieurs cibles, et nouvelle liste des joueurs (moyenne X01, classement par parties jouées, recherche)",
- "signature": "7RGJG-MMAP1-EEWP8-FST64-7WTK8-TGB8G-0M7P8-3D7G7"
+ "version": "1.12.0",
+ "sha256": "36d1098e41d496a2a093b8f3f93dc1f42d834d6681b2195f3f9f8dbd0ba99bcb",
+ "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.12.0.exe",
+ "notes": "Multicibles : joueurs, photos et stats communs à toutes les cibles, tournoi réparti sur plusieurs cibles. Toutes les cibles doivent être à jour.",
+ "signature": "V5408-MJZRD-PQRDN-QEP7D-A1RFG-JPPME-4X9HT-4T07R"
 }

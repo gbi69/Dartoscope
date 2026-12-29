@@ -1,8 +1,8 @@
 {
  "logiciel": "dartoscope",
- "version": "1.14.0",
- "sha256": "03a3fc5c46ee4406ad5500cd6339c76b26897c952728b811f4bf5cd6d86dac7a",
- "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.14.0.exe",
- "notes": "Vérification du pare-feu avec bouton pour l'autoriser, bouton Éteindre, ouverture au démarrage en plein écran, ouverture et fermeture de la cible avec le code, et mise à jour à distance depuis l'administration",
- "signature": "3XG1R-F5TX9-E0JRH-9NAQ3-28F5X-KJRK2-0XTTV-0CJA0"
+ "version": "1.15.0",
+ "sha256": "f230cd077e68147adb92315ffd3432436f730b60805ba8b87b3b756bedd85385",
+ "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.15.0.exe",
+ "notes": "Diagnostic envoyé par e-mail depuis les Paramètres (sur le PC ou à distance), le tour ne reste plus bloqué, une fléchette retirée n'est plus comptée comme plantée, score estimé marqué « ? » au lieu d'un panneau, et alerte quand une caméra a bougé",
+ "signature": "MNTAD-PWT43-JY87F-3MCKE-NHX4G-GVE45-CY3X3-CVMPM"
 }

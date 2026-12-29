@@ -1,8 +1,8 @@
 {
  "logiciel": "dartoscope",
- "version": "1.13.0",
- "sha256": "b3767d983856e4d1cd5f48d0dd415c954230875c821a68ba556823a294678235",
- "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.13.0.exe",
- "notes": "Ratés mieux signalés (message en grand, réponse directe sur la cible), bouton « Raté » toujours visible pendant la partie, et ralentis plus fluides montrant la réaction du joueur",
- "signature": "Q2A6W-A58HG-HS6EM-KB0F0-F6XBX-GK115-VTXGJ-QMNPS"
+ "version": "1.14.0",
+ "sha256": "03a3fc5c46ee4406ad5500cd6339c76b26897c952728b811f4bf5cd6d86dac7a",
+ "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.14.0.exe",
+ "notes": "Vérification du pare-feu avec bouton pour l'autoriser, bouton Éteindre, ouverture au démarrage en plein écran, ouverture et fermeture de la cible avec le code, et mise à jour à distance depuis l'administration",
+ "signature": "3XG1R-F5TX9-E0JRH-9NAQ3-28F5X-KJRK2-0XTTV-0CJA0"
 }

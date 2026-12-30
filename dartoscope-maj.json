@@ -1,8 +1,8 @@
 {
  "logiciel": "dartoscope",
- "version": "1.15.0",
- "sha256": "f230cd077e68147adb92315ffd3432436f730b60805ba8b87b3b756bedd85385",
- "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.15.0.exe",
- "notes": "Diagnostic envoyé par e-mail depuis les Paramètres (sur le PC ou à distance), le tour ne reste plus bloqué, une fléchette retirée n'est plus comptée comme plantée, score estimé marqué « ? » au lieu d'un panneau, et alerte quand une caméra a bougé",
- "signature": "MNTAD-PWT43-JY87F-3MCKE-NHX4G-GVE45-CY3X3-CVMPM"
+ "version": "1.16.0",
+ "sha256": "a108760419ee31ae4171da1c945b3515ab4c308513777339a6dd886fdd728fcb",
+ "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.16.0.exe",
+ "notes": "Follow the bird : 8 niveaux de difficulté au choix, du plus facile (tout le secteur du chiffre) au plus dur (seulement les doubles ou le bull). La description de chaque niveau s'affiche au lancement du jeu.",
+ "signature": "4W0RF-FZQF4-X2Q84-KXEKC-AW4N7-DG340-1Z3DZ-T2Y9S"
 }

@@ -1,8 +1,8 @@
 {
  "logiciel": "dartoscope",
- "version": "1.18.1",
- "sha256": "d1b941b181724664bb49ac399f50971053782c37e5b4e540dd5f9a03dc08ec22",
- "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.18.1.exe",
- "notes": "Chasse au trésor sur une île de pirate, nouvelle à chaque trésor. Les jeux fun sont annoncés avec la voix choisie dans les Paramètres. Nouveau réglage pour masquer les jeux avec alcool.",
- "signature": "8VGC9-MYVFF-M8XHR-71X8V-PKV3P-8QXF3-YZX5A-VH0RV"
+ "version": "1.18.2",
+ "sha256": "f02e5e5ee9aa6d46b6740f764731366eea763f8a1c26e66671e333019d41a0f1",
+ "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.18.2.exe",
+ "notes": "Dart Cap's : la capsule part de vous et suit la direction de la fléchette. Darts Beer Pong : la balle part de vous vers les verres d'en face, la cible reste affichée.",
+ "signature": "D7D2M-F1YQH-XWK33-YKXVR-K3DF5-Q66Z9-MHDXV-M17FY"
 }

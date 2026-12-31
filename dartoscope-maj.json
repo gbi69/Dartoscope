@@ -1,8 +1,8 @@
 {
  "logiciel": "dartoscope",
- "version": "1.17.0",
- "sha256": "47d7e6836f44aa4604d605aedc95e521d750a6637c73bb3c00048be50c3488a0",
- "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.17.0.exe",
- "notes": "11 nouveaux jeux Fun (jeu de l'oie, combat de boss, serpent, quatre à la file, bingo, envahisseurs avec décor zombies, bataille navale, coffre-fort, mystère au manoir, Darts Tycoon, Darts Kart avec la course simple). 32 jeux en tout. Correction : une caméra ouverte au mauvais format d'image est rouverte seule au lieu de bloquer la détection.",
- "signature": "GEWTV-PQCQ7-X3A9A-KW0BE-J79PT-V0X88-CS0TE-ZQ2MR"
+ "version": "1.18.0",
+ "sha256": "6143310e6b28cff95d1801115d7c0651d4fb8f10163a4df31b4dc6161b66967c",
+ "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.18.0.exe",
+ "notes": "Deux nouveaux jeux : Darts Beer Pong (verres de 7 à 3 cm) et Dart Cap's, l'entraînement au triple 20. Nouveau : paiement par QR code avec Stripe, à la demi-heure, à la partie ou à la manche. Il est désactivé par défaut et se règle dans les Paramètres.",
+ "signature": "E3M9S-VMDNS-XCDP8-HBJFG-PKX99-Q1EHZ-CWEFM-69TYQ"
 }

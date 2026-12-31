@@ -1,8 +1,8 @@
 {
  "logiciel": "dartoscope",
- "version": "1.18.2",
- "sha256": "f02e5e5ee9aa6d46b6740f764731366eea763f8a1c26e66671e333019d41a0f1",
- "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.18.2.exe",
- "notes": "Dart Cap's : la capsule part de vous et suit la direction de la fléchette. Darts Beer Pong : la balle part de vous vers les verres d'en face, la cible reste affichée.",
- "signature": "D7D2M-F1YQH-XWK33-YKXVR-K3DF5-Q66Z9-MHDXV-M17FY"
+ "version": "1.19.0",
+ "sha256": "e05173a7b9422671946da21fecca4a3f88d361a1e6fd8242bf6932c4b1d689f6",
+ "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.19.0.exe",
+ "notes": "classement des tournois en points (5 au premier, 3 au deuxième, 1 au troisième ; avec plusieurs poules, la troisième place va à la meilleure moyenne de lancers ; les tournois déjà joués sont recomptés). Les caméras retrouvent leur place et leur réglage si Windows change leurs numéros, et rechoisir les caméras garde les réglages encore bons.",
+ "signature": "XBE6C-8QS8F-QTBQE-YX833-XHTYB-SRE72-83GP7-KDJSJ"
 }

@@ -1,8 +1,8 @@
 {
  "logiciel": "dartoscope",
- "version": "1.16.0",
- "sha256": "a108760419ee31ae4171da1c945b3515ab4c308513777339a6dd886fdd728fcb",
- "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.16.0.exe",
- "notes": "Follow the bird : 8 niveaux de difficulté au choix, du plus facile (tout le secteur du chiffre) au plus dur (seulement les doubles ou le bull). La description de chaque niveau s'affiche au lancement du jeu.",
- "signature": "4W0RF-FZQF4-X2Q84-KXEKC-AW4N7-DG340-1Z3DZ-T2Y9S"
+ "version": "1.17.0",
+ "sha256": "47d7e6836f44aa4604d605aedc95e521d750a6637c73bb3c00048be50c3488a0",
+ "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.17.0.exe",
+ "notes": "11 nouveaux jeux Fun (jeu de l'oie, combat de boss, serpent, quatre à la file, bingo, envahisseurs avec décor zombies, bataille navale, coffre-fort, mystère au manoir, Darts Tycoon, Darts Kart avec la course simple). 32 jeux en tout. Correction : une caméra ouverte au mauvais format d'image est rouverte seule au lieu de bloquer la détection.",
+ "signature": "GEWTV-PQCQ7-X3A9A-KW0BE-J79PT-V0X88-CS0TE-ZQ2MR"
 }

@@ -1,8 +1,8 @@
 {
  "logiciel": "dartoscope",
- "version": "1.18.0",
- "sha256": "6143310e6b28cff95d1801115d7c0651d4fb8f10163a4df31b4dc6161b66967c",
- "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.18.0.exe",
- "notes": "Deux nouveaux jeux : Darts Beer Pong (verres de 7 à 3 cm) et Dart Cap's, l'entraînement au triple 20. Nouveau : paiement par QR code avec Stripe, à la demi-heure, à la partie ou à la manche. Il est désactivé par défaut et se règle dans les Paramètres.",
- "signature": "E3M9S-VMDNS-XCDP8-HBJFG-PKX99-Q1EHZ-CWEFM-69TYQ"
+ "version": "1.18.1",
+ "sha256": "d1b941b181724664bb49ac399f50971053782c37e5b4e540dd5f9a03dc08ec22",
+ "url": "https://raw.githubusercontent.com/gbi69/Dartoscope/main/Installer-Dartoscope-1.18.1.exe",
+ "notes": "Chasse au trésor sur une île de pirate, nouvelle à chaque trésor. Les jeux fun sont annoncés avec la voix choisie dans les Paramètres. Nouveau réglage pour masquer les jeux avec alcool.",
+ "signature": "8VGC9-MYVFF-M8XHR-71X8V-PKV3P-8QXF3-YZX5A-VH0RV"
 }
